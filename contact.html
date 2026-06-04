@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON_TECH // Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">NEON<span class="accent">_TECH</span></a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="categories.html" class="nav-link">Categories</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h2 class="page-title">Connect with Operations</h2>
+        <form id="contact-form" class="checkout-layout card" onsubmit="handleContact(event)">
+            <div class="input-wrap">
+                <label>Name</label>
+                <input type="text" required placeholder="Amaar Ahmed">
+            </div>
+            <div class="input-wrap">
+                <label>Routing Email</label>
+                <input type="email" required placeholder="abc@gmail.com">
+            </div>
+            <div class="input-wrap full">
+                <label>Transmission Payload (Message)</label>
+                <textarea rows="6" required placeholder="Write your message here..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Transmit Signal</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NEON_TECH.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

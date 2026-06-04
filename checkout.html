@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON_TECH // Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">NEON<span class="accent">_TECH</span></a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="categories.html" class="nav-link">Categories</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h2 class="page-title">Secure Checkout</h2>
+        <form id="checkout-form" class="checkout-layout card" onsubmit="handleCheckout(event)">
+            <div class="form-section">
+                <h3><i class="fas fa-shipping-fast"></i> Shipping Details</h3>
+                <div class="form-grid">
+                    <div class="input-wrap">
+                        <label>Full Name</label>
+                        <input type="text" required placeholder="Amaar Ahmed">
+                    </div>
+                    <div class="input-wrap">
+                        <label>Email Address</label>
+                        <input type="email" required placeholder="abc@gmail.com">
+                    </div>
+                    <div class="input-wrap full">
+                        <label>Shipping Address</label>
+                        <input type="text" required placeholder="karachi, Sindh, Pakistan">
+                    </div>
+                </div>
+            </div>
+            <div class="form-section">
+                <h3><i class="fas fa-credit-card"></i> Payment Information</h3>
+                <p class="payment-note">Demo Checkout - Mode Set to Simulation Interface Only</p>
+                <div class="form-grid">
+                    <div class="input-wrap full">
+                        <label>Card Number</label>
+                        <input type="text" placeholder="0000 0000 0000 0000">
+                    </div>
+                    <div class="input-wrap">
+                        <label>Expiry Date</label>
+                        <input type="text" placeholder="MM/YY">
+                    </div>
+                    <div class="input-wrap">
+                        <label>CVC</label>
+                        <input type="password" placeholder="***">
+                    </div>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Secure Order</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NEON_TECH.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
